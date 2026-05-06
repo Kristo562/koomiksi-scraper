@@ -1,0 +1,17 @@
+{
+  "name": "koomiksi-scraper",
+  "version": "1.0.0",
+  "description": "Koomiksi scrapimise script, mis ei kasuta XKCD lehte",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
